@@ -41,10 +41,7 @@ const NewChatScreen = () => {
     console.log(user);
     getOrCreateChat(user._id, {
       onSuccess: (chat) => {
-        // router.dismiss(); // go -1
-
-        console.log('Returned Chat');
-        console.log(chat);
+        router.dismiss(); // go -1
 
         setTimeout(() => {
           router.push({
